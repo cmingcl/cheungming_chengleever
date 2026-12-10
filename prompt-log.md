@@ -39,4 +39,4 @@ AI really helped me in double-checking my work. I would first complete the work 
 
 | Date | Tool | What I asked | What I got | What I did with it |
 |---|---|---|---|---|
-| 2026-10-01 | Claude (web) | ut in several ideas I brainstormed into Claude and asked for the best one  |  Claude chose Costco's $1.50 hot dog  | 
+| 2026-10-01 | Claude (web) | Put in several ideas I brainstormed into Claude and asked for the best one  |  Claude chose Costco's $1.50 hot dog  | 

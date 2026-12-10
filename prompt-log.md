@@ -30,4 +30,10 @@ started: 2026-10-02
 
 ## Reflection
 AI really helped me in double-checking my work. I would first complete the work myself, then plug my results or whatever I had written into Claude (web) to double-check. It found a lot of errors and spaces for improvement. 
-  
+
+# Prompt log
+
+## Research paper - Costco $1.50 hot dog
+
+## 2026-12-09 - Topic brainstorming and planning
+- Put in several ideas I brainstormed into Claude and asked for the best one; Claude chose Costco's $1.50 hot dog

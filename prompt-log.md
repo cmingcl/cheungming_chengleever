@@ -36,4 +36,7 @@ AI really helped me in double-checking my work. I would first complete the work 
 ## Research paper - Costco $1.50 hot dog
 
 ## 2026-12-09 - Topic brainstorming and planning
-- Put in several ideas I brainstormed into Claude and asked for the best one; Claude chose Costco's $1.50 hot dog
+
+| Date | Tool | What I asked | What I got | What I did with it |
+|---|---|---|---|---|
+| 2026-10-01 | Claude (web) | ut in several ideas I brainstormed into Claude and asked for the best one  |  Claude chose Costco's $1.50 hot dog  | 

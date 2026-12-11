@@ -32,3 +32,12 @@ If Costco raises the price of its $1.50 hot dog combo to $2.00, will the additio
 
 Every value will be verified against the original source and logged in `prompt-log.md`.
 
+## Assumptions
+1. **Two pricing scenarios.** Costco either maintains the $1.50 combo price or raises it to $2.00. The price increase is assumed to take effect in 2027 and remain in place through 2030.
+2. **Two demand-response scenarios.** The −0.38 elasticity estimate from Okrent & Kumcu (2016) and the −0.81 estimate from Andreyeva et al. (2010) will represent lower- and higher-response scenarios. Both are assumed to approximate customer responses to Costco's price increase, although neither measures demand for this specific combo.
+3. **Constant variable costs.** The estimated variable cost per combo is assumed to remain unchanged under both pricing scenarios. Fixed costs are excluded because they do not change with the pricing decision.
+4. **U.S. sales-volume estimate.** U.S. combo sales are estimated by applying Costco's U.S. share of company revenue to its reported global combo sales. This assumes combo sales are distributed geographically in proportion to revenue. The result is an estimate, not actual reported U.S. volume.
+5. **Membership retention.** Potential membership losses are measured using the $65 annual U.S. membership fee. The 92.3% renewal rate for the U.S. and Canada is used as context, but the analysis assumes the U.S. membership fee applies to the estimated lost renewals.
+6. **Competitor prices remain unchanged.** Sam's Club and other competitors are assumed to maintain their current prices. Competitor responses are acknowledged as a limitation but are not separately modeled.
+7. **Undiscounted dollars through 2030.** The analysis uses nominal prices and the undiscounted total of five years of membership-fee revenue, with no discount rate applied.
+8. **Store spending is excluded.** The calculation considers membership-fee revenue but excludes potential changes in customer spending at Costco. This makes the estimated cost of lost members lower and therefore makes the $2.00 price increase appear more favorable.

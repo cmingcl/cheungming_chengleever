@@ -6,7 +6,7 @@ Costco's $1.50 hot dog and soda combo has remained the same price since its 1984
 
 ## Economic concepts
 
-This topic connects to inflation and purchasing power, the distinction between accounting and economic profits, elasticity, and production costs. Other concepts the topic touches on are game theory, oligopolies and consumer choice. 
+This topic connects to accounting vs. economic profits, elasticity, inflation and real vs. nominal prices, and production costs. Game theory and oligopolies are also mentioned as an assumption but will not be discussed.
 
 ## Analysis I plan to run
 

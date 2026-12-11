@@ -1,4 +1,4 @@
----
+<img width="468" height="384" alt="image" src="https://github.com/user-attachments/assets/819d66b1-a7fa-4dae-b360-b0221c17f6a5" />---
 type: spec
 capability: economic-research
 engagement: individual-research-paper
@@ -11,8 +11,24 @@ built_with: "student-authored"
 
 ## Research Question
 
-If Costco raises the price of its $1.50 hot dog combo to $2.00, will the additional contribution outweigh potential membership losses through 2030, given that inflation has reduced the combo's real price by approximately 69% since 1984?
+If Costco raises the price of its $1.50 hot dog combo to $2.00, will the additional contribution outweigh potential membership losses through 2030, given that inflation has reduced the combo's real price by approximately 68% since 1985?
 
 - **Scope:** Costco's $1.50 hot dog-and-soda combination in the United States only. The analysis compares maintaining the $1.50 price with raising it to $2.00. Other food-court products and international Costco locations are excluded. Competitors' prices are assumed to remain unchanged.
-- **Time frame:** 2026–2030. The analysis uses the combo's price history since 1984 to establish the effects of inflation, but evaluates the pricing decision over the next five years.
+- **Time frame:** 2026–2030. The analysis uses the combo's price history since 1985 to establish the effects of inflation, but evaluates the pricing decision over the next four years.
 - **Unit of analysis:** Costco's U.S. hot dog-combo operation and its contribution to overall membership revenue. The analysis considers changes in combo sales, variable costs, and membership renewals rather than the profitability of individual food courts or customers.
+
+## Data Sources
+| Data item | Source | Where exactly | Used for |
+|---|---|---|---|
+| Historical and current combo price | Costco, Historical Highlights; Costco 2026 Annual Report | Historical timeline: $1.50 price since 1985; 2026 Annual Report, The FY2026 Annual Report cover photograph shows the All Beef Hot Dog and 20 oz. Soda at $1.50. | Establishing the original and current nominal price; Figure 1. |
+| CPI-U, 1985–2026 | U.S. Bureau of Labor Statistics | Series CUUR0000SA0, All items, U.S. city average, not seasonally adjusted. 1985 annual average: 107.6. November 2026: 336.040. | Deflating the nominal combo price into 1985 dollars; calculating the approximately 68.0% decline; Figure 1. |
+| Price elasticity of demand: −0.38 | Okrent & Kumcu (2016), USDA Economic Research Service, U.S. Households’ Demand for Convenience Foods, ERR-211 | Table 7, p. 23 (the discussion appears on p. 22); long-run own-price elasticity for fast-food meals and snacks. | Lower-response demand scenario; estimating the change in combo sales following a price increase. |
+| Price elasticity of demand: −0.81 | Andreyeva, Long, and Brownell (2010), The Impact of Food Prices on Consumption, American Journal of Public Health | Systematic review of 160 studies; food-away-from-home price responsiveness | Higher-response demand scenario; comparing the results with the USDA estimate. This is a broad food category, not a Costco-specific estimate. |
+| U.S. membership fee and renewal rate | Costco, 2026 Annual Report (Form 10-K) | Membership section: $65 annual U.S. membership fee; 92.3% U.S./Canada renewal rate. | Estimating membership-fee revenue lost from declining renewals and calculating the membership-renewal threshold. Note that the renewal rate combines the U.S. and Canada. |
+| Membership revenue and membership base | Costco, 2026 Annual Report (Form 10-K) | Membership-fee revenue: $5.907 billion in FY2026; paid members: 84.1 million worldwide | Providing context for the importance of membership revenue and the scale of Costco's membership business. These are worldwide figures, not U.S.-only figures. |
+| Annual combo sales volume | Costco, 2026 Annual Shareholders Meeting presentation | Food Court slide, p. 41: 245.1 million hot dog-and-soda combos sold globally in FY2025 | Input to the estimated U.S. combo volume, using the U.S. revenue-share calculation in the following row. |
+| U.S. share of company revenue | Costco, 2026 Annual Report (Form 10-K) | Note 11, segment information: FY2025 U.S. revenue of $200.046 billion and total company revenue of $275.235 billion. U.S. share: approximately 72.7%. | Estimating U.S. combo volume by applying the U.S. revenue share to global combo sales. This is a proxy, not a directly reported U.S. combo-sales figure. |
+|Variable cost per combo|Costco product prices and publicly available ingredient and labor data|Estimate the cost of the hot dog, bun, soda, packaging, and per-combo labor. Costco does not publicly disclose the actual variable cost or profit margin of the combo.|Estimating contribution at $1.50 versus $2.00, including the variable costs saved when fewer combos are sold. Clearly label the result as an estimate.|
+
+Every value will be verified against the original source and logged in `prompt-log.md`.
+

@@ -39,4 +39,6 @@ AI really helped me in double-checking my work. I would first complete the work 
 
 | Date | Tool | What I asked | What I got | What I did with it |
 |---|---|---|---|---|
-| 2026-10-01 | Claude (web) | Put in several ideas I brainstormed into Claude and asked for the best one  |  Claude chose Costco's $1.50 hot dog  | 
+| 2026-12-10 | Claude (web) | Put in several ideas I brainstormed into Claude and asked for the best one  |  Claude chose Costco's $1.50 hot dog  | 
+| 2026-12-11 | Claude (web) | asked for critique of challenge  |  got too vague  | Narrowed my question
+| 2026-12-11 | Claude (web) | asked for critique of analysis plan  |  got inconsistencies with question and analysis; still too vague on the how; cost data not named  | Revised my analysis plan to match central question; found and verified sources; added break-even analysis

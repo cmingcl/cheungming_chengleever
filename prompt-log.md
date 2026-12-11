@@ -42,3 +42,4 @@ AI really helped me in double-checking my work. I would first complete the work 
 | 2026-12-10 | Claude (web) | Put in several ideas I brainstormed into Claude and asked for the best one  |  Claude chose Costco's $1.50 hot dog  | 
 | 2026-12-11 | Claude (web) | asked for critique of challenge  |  got too vague  | Narrowed my question
 | 2026-12-11 | Claude (web) | asked for critique of analysis plan  |  got inconsistencies with question and analysis; still too vague on the how; cost data not named  | Revised my analysis plan to match central question; found and verified sources; added break-even analysis
+| 2026-12-11 | Claude (web) | asked for critique of data sources  |  to fix: time frame, the combo-volume "Used for" text, variable-cost sources; optional: warehouse share (629/914 = 68.8%) as a check, backup price source, Andreyeva table number | will make the remaining fixes; deciding whether to add the warehouse-share check |

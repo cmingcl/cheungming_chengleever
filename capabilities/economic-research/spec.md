@@ -94,3 +94,11 @@ Using the unrounded component values, the estimated total variable cost is appro
 - [ ] The paper explains the limitations of its estimates, including the use of national food-price elasticities, SameDay retail prices as cost proxies, assumed soda and packaging costs, estimated U.S. sales volume, and constant volume and costs through 2030.
 - [ ] Every AI-supplied numerical figure is independently verified and documented in prompt-log.md. The prompt log ends with a reflection that identifies at least one error caught and explains how it was corrected.
 - [ ] The paper stays within the four-page body limit, follows the required formatting and citation rules, and includes no repository URL or personal name in the body.
+
+## Out of scope
+- **International Costco locations:** the analysis focuses on U.S. operations because pricing, costs, and membership data may differ across countries.
+- **Other food-court products:** pizza, chicken bakes, and other menu items are excluded to keep the analysis focused on the $1.50 hot dog-and-soda combo.
+- **Actual customer-level demand and membership behavior:** individual purchasing decisions, customer demographics, and the direct effect of combo pricing on membership renewals cannot be measured with the available public data.
+- **Indirect effects on other in-store spending:** potential changes in member spending after a price increase or membership nonrenewal are excluded because public data does not isolate those effects.
+- **Changes in competitors' prices or strategies:** competitor responses are excluded; current competitor prices are used only as context for Costco's pricing decision.
+- **Changes in store operations and long-term cost structure:** major changes in labor practices, suppliers, production methods, or food-court operations are excluded. The model holds annual volume and estimated variable costs constant from 2027 through 2030.

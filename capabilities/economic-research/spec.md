@@ -1,4 +1,3 @@
-<img width="468" height="384" alt="image" src="https://github.com/user-attachments/assets/819d66b1-a7fa-4dae-b360-b0221c17f6a5" />---
 type: spec
 capability: economic-research
 engagement: individual-research-paper

@@ -42,3 +42,16 @@ Every value will be verified against the original source and logged in `prompt-l
 7. **Undiscounted comparison.** The analysis will compare nominal contribution and membership-fee revenue over the four years from 2027 through 2030 without applying a discount rate. Membership-fee losses will account for the assumed renewal rate over the period.
 8. **Competitor prices remain unchanged.** Sam's Club and other competitors are assumed to maintain their current prices. Competitor responses are not separately modeled and are acknowledged as a limitation.
 9. **Store spending is excluded.** The calculation considers membership-fee revenue but excludes potential changes in customer spending at Costco. This understates the potential cost of losing members and therefore makes the $2.00 price increase appear more favorable.
+
+## Model
+
+| Step | Course concept | Calculation |
+|---|---|---|
+| A | Real vs. nominal prices | Real combo price = nominal price × (CPI 1985 ÷ CPI current year). Compare the original $1.50 price with its inflation-adjusted value in 2026; Figure 1. |
+| B | Price elasticity of demand | Apply the constant-elasticity method using −0.38 and −0.81 to estimate the percentage change in combo sales after a price increase from $1.50 to $2.00. |
+| C | Variable costs and contribution | Contribution per combo = price − estimated variable cost. Compare total contribution at $1.50 and $2.00, accounting for the estimated reduction in sales and variable costs saved. |
+| D | Economic profit and opportunity cost | Compare the additional contribution from raising the price with the indirect benefit of maintaining the lower price through membership retention. |
+| E | Membership-fee revenue and break-even analysis | Calculate the expected four-year membership-fee revenue lost per additional nonrenewing member using the $65 fee and 92.3% renewal rate. Divide the additional contribution from the price increase by this amount to determine the maximum additional nonrenewals the increase could justify. |
+| F | Scenario analysis | Repeat the contribution and membership break-even calculations under both elasticity estimates and the estimated U.S. combo-sales volume. Figure 2 will compare the results. |
+| G | Decision rule | Raising the price to $2.00 is preferable if its additional contribution exceeds the expected membership-fee revenue lost from additional nonrenewals. Otherwise, maintaining $1.50 is preferable. |
+

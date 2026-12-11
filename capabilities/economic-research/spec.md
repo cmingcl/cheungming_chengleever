@@ -102,3 +102,6 @@ Using the unrounded component values, the estimated total variable cost is appro
 - **Indirect effects on other in-store spending:** potential changes in member spending after a price increase or membership nonrenewal are excluded because public data does not isolate those effects.
 - **Changes in competitors' prices or strategies:** competitor responses are excluded; current competitor prices are used only as context for Costco's pricing decision.
 - **Changes in store operations and long-term cost structure:** major changes in labor practices, suppliers, production methods, or food-court operations are excluded. The model holds annual volume and estimated variable costs constant from 2027 through 2030.
+- **Other price points:** the analysis compares only $1.50 and $2.00. A $2.00 price is a plausible, round-number increase, while identifying the profit-maximizing price would require a reliable demand curve that public data cannot provide.
+- **Game theory and oligopoly:** the analysis assumes competitors maintain their current prices and do not strategically respond to Costco's decision. Competitor reactions and strategic interactions are not modeled.
+- **Effects after 2030:** the analysis ends in 2030 and does not estimate longer-term effects on demand, membership renewals, costs, or Costco's brand.

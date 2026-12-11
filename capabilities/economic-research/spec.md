@@ -1,3 +1,4 @@
+---
 type: spec
 capability: economic-research
 engagement: individual-research-paper

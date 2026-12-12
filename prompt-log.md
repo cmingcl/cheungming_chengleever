@@ -41,5 +41,23 @@ AI really helped me in double-checking my work. I would first complete the work 
 |---|---|---|---|---|
 | 2026-12-10 | Claude (web) | Put in several ideas I brainstormed into Claude and asked for the best one  |  Claude chose Costco's $1.50 hot dog  | 
 | 2026-12-11 | Claude (web) | asked for critique of challenge  |  got too vague  | Narrowed my question
-| 2026-12-11 | Claude (web) | asked for critique of analysis plan  |  got inconsistencies with question and analysis; still too vague on the how; cost data not named  | Revised my analysis plan to match central question; found and verified sources; added break-even analysis
-| 2026-12-11 | Claude (web) | asked for critique of data sources  |  to fix: time frame, the combo-volume "Used for" text, variable-cost sources; optional: warehouse share (629/914 = 68.8%) as a check, backup price source, Andreyeva table number | will make the remaining fixes; deciding whether to add the warehouse-share check |
+| 2026-12-10 | Claude (web) | asked for critique of analysis plan  |  got inconsistencies with question and analysis; still too vague on the how; cost data not named  | Revised my analysis plan to match central question; found and verified sources; added break-even analysis
+| 2026-12-10 | Claude (web) | asked for critique of data sources  |  to fix: time frame, the combo-volume "Used for" text, variable-cost sources; optional: warehouse share (629/914 = 68.8%) as a check, backup price source, Andreyeva table number | will make the remaining fixes; deciding whether to add the warehouse-share check |
+| 2026-12-11 | Claude (desktop app) | asked for help finding primary sources for every number in my spec, check what it could, and find counterarguments | got a 27-row checklist; confirmed Nov 2026 CPI (336.040) and 245.1M in Costco's own documents; found mixed evidence on whether the combo loses money, the −0.81 confidence interval reaching 1.07, and Costco's own explanation of the FY2025 renewal decline; gave sourced counterarguments for both sides | verified each row; made spec edits |
+
+## Errors Caught
+
+- 2026-12-10 — Claude said Costco sold 345 million hot dog combos in FY2025, citing a
+  Digital Commerce 360 article. Costco's own 2026 shareholder presentation says 245.1 million,
+  and the CFO's earnings-call remarks say "over 245 million," so the 345M was a secondary-source
+  error. Using it would have overstated U.S. volume by about 41% and inflated every break-even
+  threshold. Verified against the Costco IR presentation and used 245.1M in the spec.
+
+- 2026-12-11 — Claude's first Step 4 checklist said my spec cited Sam's Club's combo price
+  as $1.38 and needed a 2026 source. My spec never states a Sam's Club price; the $1.38 came
+  from Claude's own earlier research notes. Caught it by checking my spec line by line;
+  Removed it from the checklist.
+
+- 2026-12-11 — Claude reported O*NET's food-preparation-worker wage of $16.98 as a median,
+  but O*NET's own text calls it an average. Its table labels it the 50th percentile.
+  Checked the BLS OEWS page to confirm which measure my spec should cite.

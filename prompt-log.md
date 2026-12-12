@@ -64,3 +64,6 @@ AI really helped me in double-checking my work. I would first complete the work 
 - 2026-12-11 — Claude reported O*NET's food-preparation-worker wage of $16.98 as a median,
   but O*NET's own text calls it an average. Its table labels it the 50th percentile.
   Checked the BLS OEWS page to confirm which measure my spec should cite.
+
+## Reflection
+AI was most useful as a critic and a research partner. It caught math errors ($4.69 → $4.68, $349M → $348M), flagged a quote I'd cited to the wrong source, pointed out that my rebuttal answered the wrong objection, and built a checklist that tied every number in my spec to a primary source. It also oversimplified and sometimes made things up. It called O*NET's average wage a median, and it said my spec cited a $1.38 Sam's Club price that actually came from its own earlier notes. The most serious error was its claim that Costco sold 345 million hot dog combos in FY2025, based on a Digital Commerce 360 article. I checked that against Costco's 2026 shareholder presentation, which says 245.1 million, and the CFO's earnings-call remarks, which say "over 245 million." Using the wrong figure would have overstated volume by about 41% and inflated every break-even threshold.

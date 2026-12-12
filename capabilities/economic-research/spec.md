@@ -3,8 +3,8 @@ type: spec
 capability: economic-research
 engagement: individual-research-paper
 date: 2026-12-10
-status: draft
-built_with: "student-authored"
+status: final
+built_with: "student-authored, Claude desktop"
 ---
 
 # Costco $1.50 Hot Dog in the U.S.
